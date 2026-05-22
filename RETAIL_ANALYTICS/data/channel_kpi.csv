@@ -1,0 +1,5 @@
+Sales_Channel,Total_Orders,Total_Units,Total_Revenue,Total_Gross_Profit,Gross_Margin_Pct,Avg_Discount_Pct
+In-Store,1833,68300,84230230.65,50517561.65,60.0,5.0
+Marketplace,1776,55552,66861890.75,39196998.51,58.6,8.2
+Online,1788,75527,91758806.7,54087174.96,58.9,7.4
+Wholesale,1839,99361,116917197.55,67049953.73,57.3,10.8

@@ -1,0 +1,26 @@
+Category,SKU_ID,Product_Name,Opening_Stock,Units_Received,Total_Units_Available,Units_Sold_YTD,Closing_Stock,Reorder_Point,Reorder_Flag,Weeks_of_Stock,Sell_Through_Rate_Pct,Unit_Cost,Inventory_Value
+Apparel – Tops,APT-001,Classic Crew-Neck Tee,3683,2253,5936,7779,0,1463,YES,0.0,99.9,303.62,0.0
+Apparel – Tops,APT-002,Oversized Drop-Shoulder Tee,3273,2669,5942,9044,0,1447,YES,0.0,99.9,379.62,0.0
+Apparel – Tops,APT-003,Printed Graphic Tee,4108,2129,6237,7163,0,1537,YES,0.0,99.9,322.62,0.0
+Apparel – Tops,APT-004,Striped Polo Shirt,4662,2577,7239,7472,0,1428,YES,0.0,99.9,493.62,0.0
+Apparel – Tops,APT-005,Ribbed Sleeveless Vest,5812,1527,7339,10017,0,1509,YES,0.0,99.9,265.62,0.0
+Apparel – Bottoms,APB-001,Slim Fit Chinos,4504,3382,7886,7400,486,1579,YES,2.0,93.8,569.62,276835.32
+Apparel – Bottoms,APB-002,Cargo Jogger Pants,3206,1727,4933,8666,0,1391,YES,0.0,99.9,645.62,0.0
+Apparel – Bottoms,APB-003,Wide-Leg Track Pants,4144,3262,7406,7918,0,1427,YES,0.0,99.9,607.62,0.0
+Apparel – Bottoms,APB-004,Denim Slim Jeans,4988,2129,7117,7110,7,1505,YES,0.0,99.9,759.62,5317.34
+Outerwear,OTW-001,Pullover Hoodie,3978,1647,5625,6751,0,1511,YES,0.0,99.9,797.62,0.0
+Outerwear,OTW-002,Zip-Up Sweatshirt,3062,1950,5012,9592,0,1418,YES,0.0,99.9,721.62,0.0
+Outerwear,OTW-003,Coach Jacket,3516,3564,7080,10372,0,1609,YES,0.0,99.9,949.62,0.0
+Footwear,FTW-001,Low-Top Canvas Sneakers,5640,2074,7714,9808,0,1553,YES,0.0,99.9,759.62,0.0
+Footwear,FTW-002,Chunky Sole Trainers,4275,3031,7306,5756,1550,1304,NO,7.7,78.8,1025.62,1589711.0
+Footwear,FTW-003,Slip-On Loafers,5873,2645,8518,7185,1333,1542,YES,5.6,84.4,683.62,911265.46
+Footwear,FTW-004,High-Top Basketball Shoes,4939,3589,8528,8635,0,1554,YES,0.0,99.9,1215.62,0.0
+Headwear,HDW-001,Structured Dad Cap,4540,2651,7191,7398,0,1519,YES,0.0,99.9,227.62,0.0
+Headwear,HDW-002,Washed Bucket Hat,3351,2749,6100,10122,0,1553,YES,0.0,99.9,246.62,0.0
+Headwear,HDW-003,Knit Beanie,3941,3251,7192,9509,0,1451,YES,0.0,99.9,208.62,0.0
+Headwear,HDW-004,Trucker Mesh Cap,6153,2173,8326,7526,800,1593,YES,3.3,90.4,227.62,182096.0
+Headwear,HDW-005,Corduroy Flat-Brim Cap,5124,3066,8190,9612,0,1491,YES,0.0,99.9,265.62,0.0
+Accessories,ACC-001,Canvas Tote Bag,4631,2213,6844,6717,127,1413,YES,0.6,98.1,151.62,19255.74
+Accessories,ACC-002,Crossbody Sling Bag,3165,1737,4902,6966,0,1424,YES,0.0,99.9,341.62,0.0
+Accessories,ACC-003,Reversible Belt,3781,2992,6773,9855,0,1511,YES,0.0,99.9,189.62,0.0
+Accessories,ACC-004,Patterned Sock 3-Pack,4299,2520,6819,9725,0,1601,YES,0.0,99.9,132.62,0.0

@@ -1,4 +1,4 @@
-# Retail-Analytics-Dashboard
+
 # Retail Analytics Dashboard
 
 A complete Retail Analytics and Business Intelligence project built using Python, SQL, Pandas, SQLite, and Excel Automation.
